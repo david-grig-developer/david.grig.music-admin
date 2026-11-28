@@ -1,0 +1,58 @@
+/* ==========================================================================
+   1. ТЕМНАЯ ТЕМА (Dark Mode)
+   ========================================================================== */
+.theme-dark {
+  /* Поддержка Firefox и стандартов */
+  scrollbar-color: #4a4a4a #1e1e1e; /* [цвет_ползунка] [цвет_трека] */
+  scrollbar-width: thin;
+}
+
+/* Chrome, Edge, Safari, Opera */
+.theme-dark::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.theme-dark::-webkit-scrollbar-track {
+  background: #1e1e1e; /* Глубокий темный фон */
+}
+
+.theme-dark::-webkit-scrollbar-thumb {
+  background: #4a4a4a; /* Ненавязчивый серый ползунок */
+  border-radius: 20px;
+  border: 2px solid #1e1e1e; /* Эффект отступа от краев трека */
+}
+
+.theme-dark::-webkit-scrollbar-thumb:hover {
+  background: #606060; /* Подсветка при наведении */
+}
+
+
+/* ==========================================================================
+   2. СВЕТЛАЯ ТЕМА (Light Mode)
+   ========================================================================== */
+.theme-light {
+  /* Поддержка Firefox и стандартов */
+  scrollbar-color: #c1c1c1 #f5f5f5;
+  scrollbar-width: thin;
+}
+
+/* Chrome, Edge, Safari, Opera */
+.theme-light::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.theme-light::-webkit-scrollbar-track {
+  background: #f5f5f5; /* Мягкий светлый фон */
+}
+
+.theme-light::-webkit-scrollbar-thumb {
+  background: #c1c1c1; /* Серый аккуратный ползунок */
+  border-radius: 20px;
+  border: 2px solid #f5f5f5; /* Эффект отступа */
+}
+
+.theme-light::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8; /* Подсветка при наведении */
+}
